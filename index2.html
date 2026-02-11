@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Add Video Card</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    height:100vh;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap: 23px;
+    background:linear-gradient(135deg,#667eea,#764ba2);
+}
+
+.container{
+    background:#ffffff;
+    padding:40px;
+    width:400px;
+    border-radius:20px;
+    box-shadow:0 20px 40px rgba(0,0,0,0.2);
+}
+
+.container h2{
+    text-align:center;
+    margin-bottom:25px;
+    font-weight:600;
+    color:#333;
+}
+
+.input-group{
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+}
+
+.input-group input{
+    padding:12px 15px;
+    border-radius:10px;
+    border:1px solid #ccc;
+    outline:none;
+    transition:0.3s;
+    font-size:14px;
+}
+
+.input-group input:focus{
+    border-color:#667eea;
+    box-shadow:0 0 0 3px rgba(102,126,234,0.2);
+}
+
+button{
+    margin-top:20px;
+    padding:12px;
+    width:100%;
+    border:none;
+    border-radius:10px;
+    background:linear-gradient(135deg,#667eea,#764ba2);
+    color:white;
+    font-weight:500;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+button:hover{
+    transform:translateY(-2px);
+    box-shadow:0 8px 20px rgba(0,0,0,0.2);
+}
+
+/* Example card preview */
+.card-preview{
+    margin-top:30px;
+    padding:15px;
+    border-radius:15px;
+    background:#f5f5f5;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+.card-preview h3{
+    font-size:16px;
+    margin-bottom:5px;
+}
+
+.card-preview p{
+    font-size:13px;
+    color:#555;
+}
+
+/* video container*/
+.video-container{
+    display:grid;
+    grid-template-columns:repeat(auto-fill, minmax(250px, 1fr));
+    gap:20px;
+}
+
+.video-card{
+    cursor:pointer;
+}
+
+.thumbnail{
+    width:100%;
+    height:150px;
+    border-radius:12px;
+    position:relative;
+    overflow:hidden;
+    background:#ddd;
+}
+
+.thumbnail img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    display:block;
+}
+
+.duration{
+    position:absolute;
+    bottom:8px;
+    right:8px;
+    background:rgba(0,0,0,0.8);
+    color:white;
+    font-size:12px;
+    padding:2px 6px;
+    border-radius:4px;
+    opacity:0.8;
+}
+.video-info{
+    display:flex;
+    gap:10px;
+    margin-top:10px;
+}
+
+.channel-logo{
+    width:35px;
+    height:35px;
+    border-radius:50%;
+    background:#999;
+}
+
+.video-details h4{
+    font-size:14px;
+    margin-bottom:5px;
+}
+
+.video-details p{
+    font-size:12px;
+    color:#555;
+}
+</style>
+</head>
+<body>
+
+<div class="container">
+    <h2>Add Video</h2>
+
+    <div class="input-group">
+        <input type="text" id="title" placeholder="Video Title">
+        <input type="text" id="channel" placeholder="Channel Name">
+        <input type="text" id="views" placeholder="Views">
+        <input type="text" id="months" placeholder="Months Old">
+        <input type="text" id="duration" placeholder="Duration"
+    </div>
+
+    <button>ADD VIDEO</button>
+    </div>
+
+</div>
+<div class="card-preview">
+    <div class="video-container" id="videoContainer">
+        <h2>Videos</h2>
+     
+</div>
+
+
+<script src="script2.js"></script>
+</body>
+</html>
